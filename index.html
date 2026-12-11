@@ -6,189 +6,311 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>금빛부동산 | 공장·창고·토지 전문</title>
 <style>
-* { box-sizing: border-box; }
-body {
-  margin: 0;
-  font-family: "맑은 고딕", sans-serif;
-  background: #faf8f1;
-  color: #263d32;
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+margin:0;
+font-family:"맑은 고딕",sans-serif;
+background:#fffdf5;
+color:#10213e;
+font-size:18px;
+line-height:1.7;
 }
-header {
-  background: white;
-  padding: 25px;
-  text-align: center;
+header{
+text-align:center;
+padding:30px 15px;
+background:#fffdf5;
+border-top:8px solid #c69b42;
 }
-header h1 {
-  color: #ad842d;
-  font-size: 36px;
-  margin: 0;
+.crown{
+font-size:55px;
+color:#bd902e;
+line-height:1.2;
 }
-nav {
-  background: #173d30;
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
+header h1{
+font-size:clamp(36px,7vw,65px);
+margin:0;
+letter-spacing:3px;
+color:#10213e;
 }
-nav a {
-  color: white;
-  padding: 16px;
-  text-decoration: none;
-  font-weight: bold;
+.gold{
+color:#b3872c;
 }
-nav a:hover { background: #ad842d; }
-.hero {
-  background: linear-gradient(120deg,#173d30,#416b50);
-  color: white;
-  padding: 65px 20px;
-  text-align: center;
+header p{margin:5px}
+.english{
+letter-spacing:5px;
+color:#a47b25;
+font-weight:bold;
 }
-.hero h2 {
-  font-size: clamp(28px,5vw,45px);
-  color: #f2d58a;
+nav{
+background:#10213e;
+border-top:2px solid #d6b35d;
+border-bottom:2px solid #d6b35d;
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
 }
-.hero p {
-  font-size: 21px;
-  line-height: 1.8;
+nav a{
+color:#f4d58b;
+padding:15px 22px;
+text-decoration:none;
+font-weight:bold;
 }
-.button {
-  display: inline-block;
-  background: #b58b38;
-  color: white;
-  padding: 15px 25px;
-  border-radius: 8px;
-  text-decoration: none;
-  font-weight: bold;
-  margin: 5px;
+nav a:hover{
+background:#c69b42;
+color:#10213e;
 }
-section {
-  max-width: 1100px;
-  margin: auto;
-  padding: 35px 20px;
+.hero{
+text-align:center;
+background:linear-gradient(135deg,#07162d,#183656);
+color:white;
+padding:65px 20px;
+border-bottom:5px solid #d6b35d;
 }
-section h2 { text-align: center; }
-.menu {
-  display: grid;
-  grid-template-columns: repeat(auto-fit,minmax(145px,1fr));
-  gap: 15px;
+.hero h2{
+font-size:clamp(30px,5vw,48px);
+color:#f4d58b;
+line-height:1.4;
+margin:0 0 25px;
 }
-.menu button {
-  background: white;
-  border: 1px solid #c6ad75;
-  padding: 25px 10px;
-  border-radius: 10px;
-  font-size: 19px;
-  font-weight: bold;
-  color: #263d32;
-  cursor: pointer;
+.hero p{
+font-size:21px;
 }
-.menu button:hover {
-  background: #f0dfb3;
+.btn{
+display:inline-block;
+background:linear-gradient(135deg,#f5dc93,#c49a3b);
+color:#10213e;
+font-weight:bold;
+text-decoration:none;
+padding:15px 25px;
+margin:7px;
+border-radius:8px;
+border:1px solid #b38a32;
+cursor:pointer;
+font-size:18px;
 }
-#result {
-  background: white;
-  border: 1px solid #d9c9a5;
-  border-radius: 10px;
-  padding: 25px;
-  margin-top: 25px;
-  text-align: center;
-  line-height: 1.8;
+.phone{
+font-size:clamp(25px,5vw,38px);
 }
-footer {
-  background: #173d30;
-  color: white;
-  padding: 35px 20px;
-  text-align: center;
-  line-height: 1.9;
+section{
+max-width:1200px;
+margin:auto;
+padding:40px 20px;
 }
-footer h2 { color: #f2d58a; }
-footer a { color: #f2d58a; }
-.phone {
-  font-size: 30px;
-  font-weight: bold;
+section h2{
+text-align:center;
+font-size:29px;
+margin-bottom:25px;
+}
+.categories{
+display:grid;
+grid-template-columns:repeat(6,1fr);
+gap:12px;
+}
+.category{
+background:white;
+border:2px solid #d6b35d;
+border-radius:12px;
+padding:24px 8px;
+text-align:center;
+cursor:pointer;
+color:#10213e;
+font-size:18px;
+font-weight:bold;
+}
+.category:hover,
+.category.active{
+background:#f4e5bc;
+}
+.symbol{
+display:flex;
+align-items:center;
+justify-content:center;
+width:65px;
+height:65px;
+margin:0 auto 12px;
+background:#10213e;
+color:#f4d58b;
+border:3px solid #d6b35d;
+border-radius:50%;
+font-size:30px;
+}
+.listing{
+background:white;
+border:1px solid #d6b35d;
+border-radius:12px;
+padding:35px 20px;
+margin-top:25px;
+text-align:center;
+}
+.listing h3{
+font-size:26px;
+margin:0 0 15px;
+}
+.about{
+text-align:center;
+background:#f7efd9;
+border-top:1px solid #d6b35d;
+border-bottom:1px solid #d6b35d;
+}
+.contact{
+text-align:center;
+}
+footer{
+background:#10213e;
+color:white;
+border-top:5px solid #d6b35d;
+padding:35px 20px;
+text-align:center;
+font-size:16px;
+}
+footer h2{
+color:#f4d58b;
+font-size:24px;
+}
+footer a{color:#f4d58b}
+@media(max-width:850px){
+.categories{
+grid-template-columns:repeat(3,1fr);
+}
+}
+@media(max-width:480px){
+.categories{
+grid-template-columns:repeat(2,1fr);
+}
+nav a{
+padding:12px;
+font-size:15px;
+}
+.hero{padding:40px 15px}
 }
 </style>
 </head>
 <body>
 
-<header>
-<h1>금빛부동산</h1>
-<p>GOLD REAL ESTATE</p>
-<strong>공장 · 창고 · 토지 전문 공인중개사</strong>
+<header id="home">
+<div class="crown">♛</div>
+<h1><span class="gold">금빛</span>부동산</h1>
+<p class="english">GOLD REAL ESTATE</p>
+<p><strong>공장 · 창고 · 토지 전문 공인중개사</strong></p>
+<p>대표 공인중개사 김채경</p>
 </header>
 
 <nav>
-<a href="#">HOME</a>
+<a href="#home">HOME</a>
 <a href="#properties">매물검색</a>
 <a href="#about">회사소개</a>
 <a href="#contact">고객상담</a>
 </nav>
 
 <div class="hero">
-<h2>기업의 새로운 시작,<br>금빛부동산과 함께</h2>
+<h2>기업의 새로운 시작,<br>
+금빛부동산과 함께</h2>
 <p>화성 · 오산 · 평택<br>
 공장 · 창고 · 토지 · 사업용 부동산 전문</p>
-<a class="button" href="#properties">추천매물 보기</a>
-<a class="button" href="tel:01068578589">전화 상담</a>
+<a class="btn" href="#properties">추천매물 보기</a>
+<a class="btn" href="tel:01068578589">전화 상담</a>
+<br>
+<a class="btn phone" href="tel:01068578589">
+☎ 010-6857-8589
+</a>
 </div>
 
 <section id="properties">
 <h2>어떤 부동산을 찾으시나요?</h2>
-<div class="menu">
-<button onclick="show('공장 매매')">🏭<br>공장 매매</button>
-<button onclick="show('공장 임대')">🏭<br>공장 임대</button>
-<button onclick="show('토지 매매')">🌳<br>토지 매매</button>
-<button onclick="show('창고·물류센터')">🏢<br>창고·물류센터</button>
-<button onclick="show('상가·주택')">🏡<br>상가·주택</button>
-<button onclick="show('급매물')">⭐<br>급매물</button>
+
+<div class="categories">
+<button class="category" onclick="showProperty(this,'공장 매매')">
+<span class="symbol">🏭</span>공장 매매
+</button>
+<button class="category" onclick="showProperty(this,'공장 임대')">
+<span class="symbol">🏭</span>공장 임대
+</button>
+<button class="category" onclick="showProperty(this,'토지 매매')">
+<span class="symbol">🌳</span>토지 매매
+</button>
+<button class="category" onclick="showProperty(this,'창고·물류센터')">
+<span class="symbol">🏢</span>창고·물류센터
+</button>
+<button class="category" onclick="showProperty(this,'상가·주택')">
+<span class="symbol">🏠</span>상가·주택
+</button>
+<button class="category" onclick="showProperty(this,'급매물')">
+<span class="symbol">★</span>급매물
+</button>
 </div>
-<div id="result">
-<h3>금빛 추천매물</h3>
-매물 등록 준비 중입니다.<br>
-원하시는 매물 유형을 선택하세요.
+
+<div class="listing" id="listing">
+<h3 id="propertyTitle">금빛 추천매물</h3>
+<p>매물 등록 준비 중입니다.</p>
+<p>원하시는 매물은 금빛부동산으로 문의해주세요.</p>
+<a class="btn" href="tel:01068578589">매물 상담</a>
 </div>
 </section>
 
-<section id="about">
+<div class="about" id="about">
+<section>
 <h2>금빛부동산 소개</h2>
-<p style="text-align:center;line-height:2;font-size:19px">
-고객의 소중한 자산을 함께 고민하며<br>
-공장 매매와 임대, 기업 이전 및 사업부지 상담에<br>
-최선을 다하는 금빛부동산입니다.
+<p><strong>고객의 소중한 자산, 금빛부동산과 함께</strong></p>
+<p>
+공장 매매 및 임대<br>
+기업 이전 및 사업부지 상담<br>
+창고·물류센터 전문 중개<br>
+토지·상가·건물 매매 상담
 </p>
+<p>늘 고객의 입장에서 최선을 다하겠습니다.</p>
 </section>
+</div>
 
-<section id="contact" style="text-align:center">
+<section class="contact" id="contact">
 <h2>매물 접수 및 고객 상담</h2>
 <p>공장·창고·토지 매매 및 임대 상담</p>
-<a class="button" href="tel:01068578589">전화 상담</a>
-<a class="button" href="sms:01068578589">문자 상담</a>
+<p>매도·매수·임대·임차 문의 환영합니다.</p>
+<a class="btn phone" href="tel:01068578589">
+☎ 010-6857-8589
+</a>
+<br>
+<a class="btn" href="tel:01068578589">전화 상담</a>
+<a class="btn" href="sms:01068578589">문자 상담</a>
+<a class="btn" href="mailto:corud0202@naver.com">이메일 상담</a>
 </section>
 
 <footer>
 <h2>💛 금빛부동산 공인중개사사무소</h2>
+<p>
 대표 공인중개사 : 김채경<br>
 경기도 화성시 정남면 서봉로 920,<br>
 B동 1층 105호<br>
 등록번호 : 제41590-2024-10047호<br>
-<a class="phone" href="tel:01068578589">
-010-6857-8589
-</a>
-<hr>
+전화 : <a href="tel:01068578589">010-6857-8589</a><br>
+이메일 : corud0202@naver.com
+</p>
+<p>
 참고용 자료이므로 편차가 있을수 있으며<br>
-정확한 자료는 계약진행시 별도확인가능합니다.<br><br>
+정확한 자료는 계약진행시 별도확인가능합니다.
+</p>
+<p style="color:#f4d58b">
 늘 고객의 입장에서 최선을 다하는<br>
 공인중개사가 되겠습니다. 💛
+</p>
+<p>© GOLD REAL ESTATE</p>
 </footer>
 
 <script>
-function show(category) {
-  document.getElementById("result").innerHTML =
-    "<h3>" + category + "</h3>" +
-    "<p>매물 등록 준비 중입니다.</p>" +
-    "<p>자세한 사항은 금빛부동산으로 문의해주세요.</p>" +
-    '<a class="button" href="tel:01068578589">전화 상담</a>';
+function showProperty(button,name){
+document.querySelectorAll('.category').forEach(function(el){
+el.classList.remove('active');
+});
+button.classList.add('active');
+document.getElementById('propertyTitle').textContent=name;
+document.getElementById('listing').scrollIntoView({
+behavior:'smooth',
+block:'nearest'
+});
 }
 </script>
 
 </body>
 </html>
+
+
